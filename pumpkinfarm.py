@@ -17,7 +17,6 @@ while True:
 				quantidade = 0
 				plant(Entities.Pumpkin)
 			if quantidade == get_world_size() * get_world_size():
-				do_a_flip()
 				harvest()
 			move(North)
 		move(East)
